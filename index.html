@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Task 4 by Abhishek Rudrapati">
+  <title>Task 4 - Abhishek Rudrapati</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><strong>Abhishek Rudrapati</strong><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#notes">Notes</a><a href="#shop">Products</a><a href="#contact">Contact</a><button id="themeBtn" type="button">🌙 Dark</button></div></nav>
+  <header><h1>Hi, I'm Abhishek 👋</h1><p>Aspiring web developer building with HTML, CSS and JavaScript</p><a class="cta" href="#projects">View My Projects</a></header>
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>I am an aspiring web developer and a third-year B.Sc. Information Technology student. I build pages with HTML, CSS and JavaScript.</p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card"><h3>Basic Webpage</h3><p>Dark mode and interactive button.</p><a href="https://github.com/abhishekrudrapati02/apexplanet-task-1" target="_blank" rel="noopener">View code</a></div>
+        <div class="card"><h3>Form and To-Do</h3><p>Validation and responsive layout.</p><a href="https://github.com/abhishekrudrapati02/apexplanet-task-2" target="_blank" rel="noopener">View code</a></div>
+        <div class="card"><h3>Quiz and Weather</h3><p>Uses a public API.</p><a href="https://github.com/abhishekrudrapati02/apexplanet-task-3" target="_blank" rel="noopener">View code</a></div>
+      </div>
+    </section>
+    <section id="notes">
+      <h2>Notes (saved in your browser)</h2>
+      <form id="noteForm" class="row">
+        <input id="noteInput" aria-label="New note" placeholder="Write a note">
+        <button type="submit">Add</button>
+      </form>
+      <p id="noteCount" aria-live="polite"></p>
+      <ul id="noteList"></ul>
+    </section>
+    <section id="shop">
+      <h2>Products</h2>
+      <div class="row">
+        <select id="category" aria-label="Category">
+          <option value="All">All categories</option>
+          <option>Electronics</option><option>Stationery</option><option>Accessories</option>
+        </select>
+        <select id="maxPrice" aria-label="Maximum price">
+          <option value="100000">Any price</option>
+          <option value="500">Up to ₹500</option>
+          <option value="1000">Up to ₹1000</option>
+        </select>
+        <select id="sort" aria-label="Sort by">
+          <option value="rating">Top rated</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+      <p id="resultCount" aria-live="polite"></p>
+      <div id="productList" class="grid"></div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="https://github.com/abhishekrudrapati02" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/abhishek-rudrapati-1815a3327/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </section>
+  </main>
+  <footer>Task 4: Full Project Implementation</footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#f2f6f7;color:#1f2933;line-height:1.6}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px 32px;background:#0f6674;color:#fff}
+nav a{color:#fff;text-decoration:none;margin-left:16px}
+main{max-width:960px;margin:24px auto;padding:0 16px}
+section{background:#fff;border-radius:10px;padding:20px;margin-bottom:20px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+h2{color:#0f6674;margin-bottom:12px}
+a{color:#0f6674}
+button,input,select,textarea{font:inherit;padding:8px 14px;border-radius:6px;border:1px solid #cbd2d9;max-width:100%}
+button{background:#0f6674;color:#fff;border:0;cursor:pointer}
+button:hover{background:#0a4a54}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{border:1px solid #e4e7eb;border-radius:8px;padding:12px}
+.card img{width:100%;height:auto;border-radius:6px}
+ul{list-style:none}
+li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #e4e7eb;overflow-wrap:anywhere}
+footer{text-align:center;padding:16px}
+@media (max-width:600px){body{font-size:15px}nav{flex-direction:column;padding:12px}nav a{margin:0 8px}main{margin:12px auto}}
+
+/* UI upgrade */
+nav{position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+nav button{margin-left:16px;border:1px solid #fff;background:transparent}
+header{text-align:center;color:#fff;padding:56px 16px;background:linear-gradient(135deg,#0f6674,#14919b 60%,#2bb0a6)}
+header h1{font-size:clamp(1.8rem,5vw,2.8rem)}
+.cta{display:inline-block;margin-top:16px;padding:10px 24px;border-radius:30px;background:#fff;color:#0f6674;font-weight:600;text-decoration:none}
+section{scroll-margin-top:90px}
+.card{transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.icon{font-size:2.2rem}
+button,.cta{transition:transform .15s,background .15s}
+button:active,.cta:active{transform:scale(.96)}
+:focus-visible{outline:3px solid #f6ad55;outline-offset:2px}
+#noteInput{flex:1;min-width:0}
+#noteCount,#resultCount{color:#627d98;margin-bottom:8px}
+body.dark{background:#12181f;color:#e4e7eb}
+body.dark section{background:#1f2933}
+body.dark .card,body.dark li{border-color:#3e4c59}
+body.dark h2,body.dark a:not(.cta){color:#5fd3dc}
+body.dark nav a{color:#fff}
+body.dark input,body.dark select{background:#323f4b;color:#fff;border-color:#52606d}
+@media (max-width:600px){nav{position:static}header{padding:32px 16px}}
